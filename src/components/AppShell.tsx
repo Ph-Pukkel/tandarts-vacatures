@@ -91,7 +91,9 @@ export function AppShell({ vacatures }: AppShellProps) {
       <Onboarding
         initialFilters={state.filters}
         totalVacatures={vacatures.length}
+        hasHistory={state.liked.length > 0 || state.dismissed.length > 0}
         onDone={handleOnboardingDone}
+        onResetHistory={handleReset}
       />
     );
   }

@@ -8,6 +8,7 @@ import {
   Briefcase,
   ChevronRight,
   Sparkles,
+  RefreshCw,
 } from "lucide-react";
 import {
   SwipeFilters,
@@ -24,12 +25,14 @@ import { getAllCities, getCityCoords } from "@/lib/geo";
 interface OnboardingProps {
   initialFilters: SwipeFilters;
   totalVacatures: number;
+  hasHistory: boolean;
   onDone: (filters: SwipeFilters) => void;
+  onResetHistory: () => void;
 }
 
 const AFSTAND_MAX = 150;
 
-export function Onboarding({ initialFilters, totalVacatures, onDone }: OnboardingProps) {
+export function Onboarding({ initialFilters, totalVacatures, hasHistory, onDone, onResetHistory }: OnboardingProps) {
   const [filters, setFilters] = useState<SwipeFilters>(initialFilters);
   const [citySuggestions, setCitySuggestions] = useState<string[]>([]);
   const [showSuggestions, setShowSuggestions] = useState(false);
@@ -192,7 +195,7 @@ export function Onboarding({ initialFilters, totalVacatures, onDone }: Onboardin
       </div>
 
       {/* CTA */}
-      <div className="safe-bottom shrink-0 px-6 pb-6">
+      <div className="safe-bottom shrink-0 space-y-3 px-6 pb-6">
         <button
           onClick={() => onDone(filters)}
           className="flex w-full items-center justify-center gap-2.5 rounded-2xl bg-gradient-to-r from-mint-500 to-mint-600 py-4 text-base font-bold text-white shadow-xl shadow-mint-500/30 transition-all active:scale-[0.97]"
@@ -200,6 +203,15 @@ export function Onboarding({ initialFilters, totalVacatures, onDone }: Onboardin
           Start met swipen
           <ChevronRight className="h-5 w-5" />
         </button>
+        {hasHistory && (
+          <button
+            onClick={onResetHistory}
+            className="flex w-full items-center justify-center gap-2 rounded-2xl border border-white/10 py-3.5 text-sm font-semibold text-white/50 transition-all active:bg-white/5"
+          >
+            <RefreshCw className="h-4 w-4" />
+            Swipe-geschiedenis wissen
+          </button>
+        )}
       </div>
     </div>
   );
