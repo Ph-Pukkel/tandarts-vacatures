@@ -1,0 +1,248 @@
+{
+  "vacatureplatforms": [
+    {
+      "naam": "KNMT Vacaturebank",
+      "url": "https://knmt.nl/vacatures",
+      "type": "vacaturebank",
+      "beschrijving": "Officiële vacaturebank van de beroepsvereniging. 1700+ vacatures in de mondzorg."
+    },
+    {
+      "naam": "Indeed Nederland",
+      "url": "https://nl.indeed.com/q-tandarts-vacatures.html",
+      "type": "vacaturebank",
+      "beschrijving": "Grootste vacatureplatform, 800+ tandarts gerelateerde vacatures."
+    },
+    {
+      "naam": "Nationale Vacaturebank",
+      "url": "https://www.nationalevacaturebank.nl/vacatures/functie/tandarts",
+      "type": "vacaturebank",
+      "beschrijving": "100+ tandarts vacatures, filter op parttime/fulltime en regio."
+    },
+    {
+      "naam": "MondzorgVacatures",
+      "url": "https://www.mondzorgvacatures.nl/",
+      "type": "vacaturebank",
+      "beschrijving": "Gespecialiseerd platform voor de mondzorgsector."
+    },
+    {
+      "naam": "Dentaljob",
+      "url": "https://dentaljob.nl/vacatures",
+      "type": "vacaturebank",
+      "beschrijving": "Vacatureplatform specifiek voor tandheelkunde."
+    },
+    {
+      "naam": "JouwMondzorgJob",
+      "url": "https://jouwmondzorgjob.nl/vacatures/",
+      "type": "vacaturebank",
+      "beschrijving": "Platform voor mondzorg-professionals."
+    },
+    {
+      "naam": "Mondzorgbaan",
+      "url": "https://www.mondzorgbaan.nl/",
+      "type": "vacaturebank",
+      "beschrijving": "Vacaturesite van de Vereniging Bevlogen Tandartsen."
+    },
+    {
+      "naam": "Glassdoor",
+      "url": "https://www.glassdoor.nl/Vacature/tandarts-vacatures-SRCH_KO0,8.htm",
+      "type": "vacaturebank",
+      "beschrijving": "Vacatures met bedrijfsreviews en salarisinformatie."
+    }
+  ],
+  "bemiddelingsbureaus": [
+    {
+      "naam": "Talent voor Tanden",
+      "url": "https://talentvoortanden.nl/vacatures/tandarts-vacatures/",
+      "type": "bemiddeling",
+      "beschrijving": "Gespecialiseerd werving- en selectiebureau voor mondzorg."
+    },
+    {
+      "naam": "Care Force",
+      "url": "https://www.care-force.com/vacancies/dental",
+      "type": "bemiddeling",
+      "beschrijving": "Internationaal bemiddelingsbureau voor tandartsen in NL en BE."
+    },
+    {
+      "naam": "Dental Care Professionals",
+      "url": "https://www.dentalcareprofessionals.nl/vacatures/tandarts-vacatures/",
+      "type": "bemiddeling",
+      "beschrijving": "Landelijk bureau voor ZZP en loondienst tandartsen."
+    },
+    {
+      "naam": "Dental Hero",
+      "url": "https://dental-hero.nl/tandartsen/",
+      "type": "bemiddeling",
+      "beschrijving": "Helpt buitenlandse tandartsen aan werk in Nederland."
+    }
+  ],
+  "tandartsketens": [
+    {
+      "naam": "Dental Clinics (TopMondzorg)",
+      "url": "https://www.werkenbijdentalclinics.nl/",
+      "type": "keten",
+      "beschrijving": "125+ praktijken door heel Nederland. Onderdeel van TopMondzorg/Nordic Capital.",
+      "vestigingen": "Landelijk, 125+ locaties"
+    },
+    {
+      "naam": "Colosseum Dental Benelux",
+      "url": "https://colosseumdental.nl/werken-bij/",
+      "type": "keten",
+      "beschrijving": "Internationale keten (Jacobs Holding) met honderden praktijken. Incl. Samenwerkende Tandartsen.",
+      "vestigingen": "Landelijk, honderden locaties"
+    },
+    {
+      "naam": "Fresh Tandartsen",
+      "url": "https://www.freshtandartsen.nl/werken-bij/",
+      "type": "keten",
+      "beschrijving": "Groeiende keten (Livingbridge) met eigen Fresh Academy.",
+      "vestigingen": "Landelijk, meerdere locaties"
+    },
+    {
+      "naam": "Prime Dental Alliance (PDA)",
+      "url": "https://www.werkenbijpda.nl/",
+      "type": "keten",
+      "beschrijving": "Innovatieve alliantie (Certitudo Capital) met PDA Academy.",
+      "vestigingen": "Landelijk, meerdere locaties"
+    },
+    {
+      "naam": "Dental365",
+      "url": "https://dental365.nl/vacatures/",
+      "type": "keten",
+      "beschrijving": "24/7 spoedzorg keten met 16 locaties.",
+      "vestigingen": "Amsterdam, Den Haag, Breda, Rotterdam, Gouda, Dordrecht, Ede, Deventer, Apeldoorn, Zeeland, Leeuwarden, Sneek, Rhoon, Arnhem, Hoogeveen, Venlo"
+    },
+    {
+      "naam": "Lassus Tandartsen",
+      "url": "https://lassustandartsen.nl/vacatures/",
+      "type": "keten",
+      "beschrijving": "Zelfstandige keten met focus op kwaliteit.",
+      "vestigingen": "Amsterdam, Lelystad, Tilburg, Den Haag, De Bilt"
+    },
+    {
+      "naam": "BGB Tandartsen / BGB Dentistry",
+      "url": "https://bgbdentistry.recruitee.com/",
+      "type": "keten",
+      "beschrijving": "Moderne klinieken in Brabant en omgeving.",
+      "vestigingen": "Den Bosch, Breda, en meer"
+    },
+    {
+      "naam": "Tandarts Today",
+      "url": "https://werkenbijtandartstoday.nl/vacatures/",
+      "type": "keten",
+      "beschrijving": "Keten van Glide Healthcare.",
+      "vestigingen": "Landelijk, meerdere locaties"
+    },
+    {
+      "naam": "DentalZorg",
+      "url": "https://www.dentalzorg.com/careers",
+      "type": "keten",
+      "beschrijving": "Professionele organisatie met praktijken in Noord-Holland.",
+      "vestigingen": "Amsterdam, Zaanstreek"
+    },
+    {
+      "naam": "PUUR Mondzorg",
+      "url": "https://puurmondzorg.nl/werken-bij/vacatures/",
+      "type": "keten",
+      "beschrijving": "Keten (5CS Partners) met focus op patiëntgerichte zorg.",
+      "vestigingen": "Landelijk, meerdere locaties"
+    },
+    {
+      "naam": "GAEV Dental",
+      "url": "https://gaevdental.recruitee.com/vacatures",
+      "type": "keten",
+      "beschrijving": "Zelfstandige tandartsenorganisatie.",
+      "vestigingen": "Meerdere locaties"
+    },
+    {
+      "naam": "Clinias Dental Group",
+      "url": "https://www.clinias.nl/",
+      "type": "keten",
+      "beschrijving": "Keten van Bencis Capital Partners.",
+      "vestigingen": "Meerdere locaties"
+    },
+    {
+      "naam": "Denteam",
+      "url": "https://www.denteam.nl/",
+      "type": "keten",
+      "beschrijving": "Keten van G Square Capital.",
+      "vestigingen": "Meerdere locaties"
+    },
+    {
+      "naam": "De Tandartsengroep",
+      "url": "https://www.detandartsengroep.nl/",
+      "type": "keten",
+      "beschrijving": "Keten van HC Partners.",
+      "vestigingen": "Meerdere locaties"
+    },
+    {
+      "naam": "Mondzorggilde",
+      "url": "https://www.mondzorggilde.nl/",
+      "type": "keten",
+      "beschrijving": "Zelfstandige overkoepelende organisatie.",
+      "vestigingen": "Meerdere locaties"
+    },
+    {
+      "naam": "TCN (Tandheelkundig Centrum Nederland)",
+      "url": "https://tcn.nl/vacatures/",
+      "type": "keten",
+      "beschrijving": "Tandheelkundige centra door Nederland.",
+      "vestigingen": "Meerdere locaties"
+    },
+    {
+      "naam": "Vitadent",
+      "url": "https://www.vitadent.nl/",
+      "type": "keten",
+      "beschrijving": "Gespecialiseerd in mondzorg voor ouderen in zorginstellingen.",
+      "vestigingen": "Ambulant, landelijk"
+    },
+    {
+      "naam": "De Tandartsenkliniek",
+      "url": "https://tandartsenkliniek.nl/vacatures/",
+      "type": "keten",
+      "beschrijving": "Kliniek met tandarts vacatures.",
+      "vestigingen": "Meerdere locaties"
+    },
+    {
+      "naam": "Team Tandartsen",
+      "url": "https://teamtandartsen.nl/en/vacatures/",
+      "type": "keten",
+      "beschrijving": "Tandartsenorganisatie met open sollicitaties.",
+      "vestigingen": "Meerdere locaties"
+    },
+    {
+      "naam": "Ortho Center",
+      "url": "https://www.orthocenter.nl/",
+      "type": "keten",
+      "beschrijving": "Gespecialiseerd in orthodontie.",
+      "vestigingen": "Landelijk, meerdere locaties"
+    },
+    {
+      "naam": "TopMondzorg (overkoepelend)",
+      "url": "https://www.topmondzorg.nl/",
+      "type": "keten",
+      "beschrijving": "Moederorganisatie van Dental Clinics, TopOrtho, Proclin, MondzorgPlus, Omnios, MKA Groep.",
+      "vestigingen": "Landelijk"
+    },
+    {
+      "naam": "MKA Groep",
+      "url": "https://mkagroep.nl/",
+      "type": "keten",
+      "beschrijving": "Kaakchirurgie groep, onderdeel TopMondzorg.",
+      "vestigingen": "Meerdere locaties"
+    },
+    {
+      "naam": "Corus Dental",
+      "url": "https://www.corusdental.com/nl/werken-bij",
+      "type": "keten",
+      "beschrijving": "Tandartsenorganisatie met carrièrepagina.",
+      "vestigingen": "Meerdere locaties"
+    },
+    {
+      "naam": "Europe Medicare",
+      "url": "https://www.europemedicare.com/",
+      "type": "keten",
+      "beschrijving": "Werving van tandartsen, met name in Noord-NL en Zeeland.",
+      "vestigingen": "Assen, Terneuzen, en meer"
+    }
+  ]
+}

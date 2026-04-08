@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TandartsBanen.nl — Alle tandarts vacatures in Nederland
 
-## Getting Started
+Professionele vacaturesite die alle tandarts posities in Nederland aggregeert. Zoekbaar op afstand, specialisme, salaris (vast én percentage), provincie en dienstverband.
 
-First, run the development server:
+## Starten
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **88+ vacatures** van 24+ bronnen (ketens, platforms, bemiddelingsbureaus)
+- **Salaris filter** — filter op vast salaris (€/mnd) of percentage van omzet (ZZP)
+- **Afstand zoeken** — typ je stad, kies radius (10-150 km), sorteer op dichtstbij
+- **10 specialismen** — van Algemeen Tandarts tot Implantoloog en Kaakchirurg
+- **Alle 12 provincies** vertegenwoordigd
+- **Uitgelichte vacatures** — topposities gemarkeerd
+- **Responsive** — sidebar filters op desktop, opvouwbaar op mobiel
+- **Dagelijks bijgewerkt** via Claude CLI cron job
 
-## Learn More
+## Bronnen (26+)
 
-To learn more about Next.js, take a look at the following resources:
+### Vacatureplatforms
+KNMT · Indeed · Nationale Vacaturebank · MondzorgVacatures · Dentaljob · JouwMondzorgJob · Mondzorgbaan
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Bemiddelingsbureaus
+Talent voor Tanden · Care Force · Dental Care Professionals · Dental Hero
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Tandartsketens (24)
+Dental Clinics · Colosseum Dental · Fresh Tandartsen · Prime Dental Alliance · Dental365 · Lassus Tandartsen · BGB Tandartsen · Tandarts Today · DentalZorg · PUUR Mondzorg · GAEV Dental · Clinias · Denteam · De Tandartsengroep · Mondzorggilde · TCN · Vitadent · De Tandartsenkliniek · Team Tandartsen · Ortho Center · TopMondzorg · MKA Groep · Corus Dental · Europe Medicare
 
-## Deploy on Vercel
+Volledige bronnenlijst met URLs: `data/bronnen.json`
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Dagelijkse Updates (Claude CLI)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+# Handmatig
+claude -p "Lees CLAUDE.md en voer de dagelijkse vacature-update uit."
+
+# Automatisch via crontab (dagelijks 8:00)
+0 8 * * * cd /Users/macminion/Vac/tandarts-vacatures && claude -p "Lees CLAUDE.md en voer de dagelijkse vacature-update uit."
+```
+
+## Tech Stack
+
+- Next.js 16 (App Router, Turbopack)
+- Tailwind CSS v4
+- TypeScript
+- Lucide React icons
+- JSON-based data (geen externe database)
+
+## Projectstructuur
+
+```
+data/vacatures.json      # Alle vacatures (door Claude CLI bijgewerkt)
+data/bronnen.json        # Alle bronnen met URLs (referentie voor cron)
+src/app/page.tsx          # Hoofdpagina
+src/components/           # Header, Filters, VacatureCard, StatsBar, etc.
+src/lib/types.ts          # Types (incl. SalarisType)
+src/lib/geo.ts            # 70+ NL steden met coördinaten + haversine
+src/lib/vacatures.ts      # Filter-, sorteer- en statistieklogica
+CLAUDE.md                 # Instructies voor Claude CLI cron job
+```
